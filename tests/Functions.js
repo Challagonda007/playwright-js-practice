@@ -22,7 +22,7 @@ var fun = function(c,d)
 console.log(fun(3,5));
 
 
-// arror functions
+// moderrn way of functions is --- arror functions
 
 var arrow = (e,f)=> e+f
 console.log(arrow(1,2));
